@@ -1,0 +1,157 @@
+14:00:18 === [S1-1] Remove Defender default definitions feature ===
+14:00:24   
+14:00:24   [==========================100.0%==========================] 
+14:00:24   The operation completed successfully.
+14:00:24 === [S1-2] Remove Sense (Defender ATP) capability ===
+14:00:27   For more information, review the log file.
+14:00:27   
+14:00:27   The DISM log file can be found at C:\WINDOWS\Logs\DISM\dism.log
+14:00:27 === [S1-3] Remove ProvisionedAppxPackage: CrossDevice, WindowsTerminal, Edge leftovers ===
+14:00:30   OK   MicrosoftWindows.CrossDevice_1.26062.105.0_neutral_~_cw5n1h2txyewy
+14:00:32   skip Microsoft.WindowsTerminal_1.22.12111.0_neutral_~_8wekyb3d8bbwe
+14:00:33   skip Microsoft.WindowsTerminal_3001.22.12111.0_neutral_~_8wekyb3d8bbwe
+14:00:37   OK   Microsoft.YourPhone_1.26062.148.0_neutral_~_8wekyb3d8bbwe
+14:00:39   skip MicrosoftWindows.Client.WebExperience_2026.826.1948.0_neutral_~_cw5n1h2txyewy
+14:00:40   skip Microsoft.StartExperiencesApp_1.0.0.0_neutral_~_cw5n1h2txyewy
+14:00:42   skip MicrosoftWindows.CrossDevice_1.26062.126.0_neutral_~_cw5n1h2txyewy
+14:00:42 --- STAGE 1 DONE ---
+14:01:02 === [S1b] exact-name appx removal ===
+14:01:04   OK   Microsoft.WindowsTerminal_3001.24.11911.0_neutral_~_8wekyb3d8bbwe
+14:01:10   OK   MicrosoftWindows.Client.WebExperience_526.17301.80.9_neutral_~_cw5n1h2txyewy
+14:01:12   OK   Microsoft.BingSearch_2022.1.43.0_neutral_~_8wekyb3d8bbwe
+14:01:15   OK   Clipchamp.Clipchamp_4.5.10920.0_neutral_~_yxz26nhyzhsrt
+14:01:18   OK   Microsoft.BingNews_4.11.6001.0_neutral_~_8wekyb3d8bbwe
+14:01:21   OK   Microsoft.BingWeather_4.54.63038.0_neutral_~_8wekyb3d8bbwe
+14:01:24   OK   Microsoft.GamingApp_2026.514.51.0_neutral_~_8wekyb3d8bbwe
+14:01:27   OK   Microsoft.GetHelp_10.2407.40222.0_neutral_~_8wekyb3d8bbwe
+14:01:30   OK   Microsoft.MicrosoftOfficeHub_19.2506.56051.0_neutral_~_8wekyb3d8bbwe
+14:01:33   OK   Microsoft.MicrosoftSolitaireCollection_4.25.4290.0_neutral_~_8wekyb3d8bbwe
+14:01:36   OK   Microsoft.MicrosoftStickyNotes_6.1.5.0_neutral_~_8wekyb3d8bbwe
+14:01:39   OK   Microsoft.OutlookForWindows_1.0.0.0_neutral__8wekyb3d8bbwe
+14:01:42   OK   Microsoft.PowerAutomateDesktop_11.2511.178.0_neutral_~_8wekyb3d8bbwe
+14:01:44   OK   Microsoft.Todos_2.176.7601.0_neutral_~_8wekyb3d8bbwe
+14:01:47   OK   Microsoft.Windows.DevHome_0.100.128.0_neutral_~_8wekyb3d8bbwe
+14:01:50   OK   Microsoft.WindowsFeedbackHub_2.2607.201.0_neutral_~_8wekyb3d8bbwe
+14:01:53   OK   Microsoft.Xbox.TCUI_1.23.28005.0_neutral_~_8wekyb3d8bbwe
+14:01:56   OK   Microsoft.XboxGamingOverlay_7.325.7221.0_neutral_~_8wekyb3d8bbwe
+14:01:58   OK   Microsoft.XboxIdentityProvider_12.130.2510.6003_neutral_~_8wekyb3d8bbwe
+14:02:01   OK   Microsoft.XboxSpeechToTextOverlay_1.123.11001.0_neutral_~_8wekyb3d8bbwe
+14:02:05   OK   MicrosoftCorporationII.QuickAssist_2.0.56.0_neutral_~_8wekyb3d8bbwe
+14:02:07   OK   MSTeams_1.0.0.1_x64__8wekyb3d8bbwe
+14:02:07   appx removed=22 failed=0
+14:02:07 === [S1c] capabilities ===
+14:02:16   OK   Microsoft.Windows.Notepad.System~~~~0.0.1.0
+14:02:24   OK   App.StepsRecorder~~~~0.0.1.0
+14:02:31   OK   MathRecognizer~~~~0.0.1.0
+14:02:39   OK   Hello.Face.20134~~~~0.0.1.0
+14:02:48   OK   Media.WindowsMediaPlayer~~~~0.0.12.0
+14:02:55   OK   Microsoft.Wallpapers.Extended~~~~0.0.1.0
+14:02:55 --- STAGE 1b DONE ---
+14:03:23 === [S2-A] delete Defender directories ===
+14:03:23   PARTIAL Program Files\Windows Defender : Access to the path 'D:\iso_build\mountpro\Program Files\Windows Defender\Offline\EppManifest.dll' is denied.
+14:03:23   FAILED Program Files\Windows Defender
+14:03:23   PARTIAL Program Files\Windows Defender Advanced Threat Protection : Access to the path 'D:\iso_build\mountpro\Program Files\Windows Defender Advanced Threat Protection\Classification\Configuration' is denied.
+14:03:23   FAILED Program Files\Windows Defender Advanced Threat Protection
+14:03:23   DELETED ProgramData\Microsoft\Windows Defender
+14:03:23   PARTIAL ProgramData\Microsoft\Windows Defender Advanced Threat Protection : Access to the path 'D:\iso_build\mountpro\ProgramData\Microsoft\Windows Defender Advanced Threat Protection\Cache' is denied.
+14:03:23   FAILED ProgramData\Microsoft\Windows Defender Advanced Threat Protection
+14:03:23   PARTIAL Windows\System32\SecurityHealth : Access to the path 'D:\iso_build\mountpro\Windows\System32\SecurityHealth' is denied.
+14:03:23   FAILED Windows\System32\SecurityHealth
+14:03:23 === [S2-B] delete Defender engine/driver binaries ===
+14:03:23   FAIL Windows\System32\drivers\WdFilter.sys
+14:03:23   FAIL Windows\System32\drivers\WdNisDrv.sys
+14:03:23   FAIL Windows\System32\drivers\WdBoot.sys
+14:03:23   FAIL Windows\System32\drivers\MsSecFlt.sys
+14:03:23   FAIL Windows\System32\SecurityHealthService.exe
+14:03:23   FAIL Windows\System32\SecurityHealthSystray.exe
+14:03:23   FAIL Windows\System32\SecurityHealthAgent.dll
+14:03:23   FAIL Windows\System32\SecurityHealthProxyStub.dll
+14:03:23   FAIL Windows\System32\SecurityHealthSSO.dll
+14:03:23   FAIL Windows\System32\smartscreen.exe
+14:03:23   FAIL Windows\System32\smartscreenps.dll
+14:03:23   absnt Windows\System32\SmartScreenSettings.exe
+14:03:23 === [S2-C] disable Defender services ===
+14:03:23   Start=4 (disabled)  WinDefend
+14:03:23   Start=4 (disabled)  WdNisSvc
+14:03:23   Start=4 (disabled)  Sense
+14:03:23   Start=4 (disabled)  SecurityHealthService
+14:03:23   Start=4 (disabled)  wscsvc
+14:03:23   Start=4 (disabled)  WdFilter
+14:03:23   Start=4 (disabled)  WdNisDrv
+14:03:23   Start=4 (disabled)  WdBoot
+14:03:23   Start=4 (disabled)  MsSecFlt
+14:03:23   Start=4 (disabled)  SecurityHealthService
+14:03:23 === [S2-D] remove Defender scheduled tasks ===
+14:03:23   absent Windows Defender task folder
+14:03:23 === [S2-E] disable SmartScreen ===
+14:03:23   SmartScreen = Off (policy + shell)
+14:03:41 === [S2b-A] take-ownership + delete Defender directories ===
+14:03:41   FAILED  D:\iso_build\mountpro\Program Files\Windows Defender : 调用“Delete”并传入“2”个参数时发生异常：“Access to the path '\\?\D:\iso_build\mountpro\Program Files\Windows Defender' is denied.”
+14:03:43   DELETED(io) D:\iso_build\mountpro\Program Files\Windows Defender Advanced Threat Protection
+14:03:43   absent  D:\iso_build\mountpro\ProgramData\Microsoft\Windows Defender
+14:03:43   DELETED(io) D:\iso_build\mountpro\ProgramData\Microsoft\Windows Defender Advanced Threat Protection
+14:03:43   DELETED D:\iso_build\mountpro\Windows\System32\SecurityHealth
+14:03:43 === [S2b-B] take-ownership + delete Defender binaries ===
+14:03:43   DEL WdFilter.sys                                        612 KB
+14:03:43   DEL WdNisDrv.sys                                        100 KB
+14:03:43   DEL WdBoot.sys                                           20 KB
+14:03:43   DEL MsSecFlt.sys                                        385 KB
+14:03:43   DEL SecurityHealthService.exe                           143 KB
+14:03:43   DEL SecurityHealthSystray.exe                           264 KB
+14:03:43   DEL SecurityHealthAgent.dll                           1,385 KB
+14:03:43   DEL SecurityHealthProxyStub.dll                         189 KB
+14:03:43   DEL SecurityHealthSSO.dll                               932 KB
+14:03:43   DEL smartscreen.exe                                     596 KB
+14:03:43   DEL smartscreenps.dll                                   120 KB
+14:03:43 --- STAGE 2b DONE ---
+14:04:09 === [S3-A] disable services in OFFSYS hive ===
+14:04:09   Start=4  DiagTrack
+14:04:09   Start=4  dmwappushservice
+14:04:09   Start=4  WerSvc
+14:04:09   Start=4  wercplsupport
+14:04:09   Start=4  PcaSvc
+14:04:09   Start=4  DPS
+14:04:09   Start=4  WdiServiceHost
+14:04:09   Start=4  WdiSystemHost
+14:04:09   Start=4  diagsvc
+14:04:09   Start=4  RetailDemo
+14:04:09   Start=4  MapsBroker
+14:04:09   skip(missing) diagnosticshub.standardcollector.service
+14:04:09   Start=4  SysMain
+14:04:09   Start=4  WSearch
+14:04:09   skip(missing) CrossDeviceService
+14:04:09   Start=4  CDPSvc
+14:04:09   Start=4  CDPUserSvc
+14:04:09   Start=4  VSS
+14:04:09   Start=4  swprv
+14:04:09   Start=4  SDRSVC
+14:04:09   Start=4  DoSvc
+14:04:09   Start=4  WpnService
+14:04:09   Start=4  WpnUserService
+14:04:09   Start=4  lfsvc
+14:04:09   Start=4  XblAuthManager
+14:04:09   Start=4  XblGameSave
+14:04:09   Start=4  XboxNetApiSvc
+14:04:09   Start=4  XboxGipSvc
+14:04:09   Start=4  PhoneSvc
+14:04:09   skip(missing) TabletServicePen
+14:04:09   Start=4  WpcMonSvc
+14:04:09   Start=4  SEMgrSvc
+14:04:09   Start=4  SmsRouter
+14:04:09   skip(missing) SharedRealitySvc
+14:04:09   skip(missing) MixedRealityOpenXRSvc
+14:04:09   total disabled = 30
+14:04:09 === [S3-B] CrossDevice resume off (SOFTWARE hive) ===
+14:04:09   CrossDevice = Off
+14:04:09 === [S3-C] telemetry policy off ===
+14:04:09   AllowTelemetry = 0 (Security/off)
+14:04:09 === [S3-D] prefetch off ===
+14:04:10   EnablePrefetcher = 0
+14:04:10 === [S3-E] memory compression off ===
+14:04:10   (MMAgent handled at first logon; registry poke noted)
+14:05:33 === [S4-A] delete Microsoft.SecHealthUI bundle folder ===
+14:05:33   DELETED SecHealthUI bundle
+14:05:33 === [S4-B] delete leftover SecurityHealth dlls ===
+14:05:33   FAIL SecurityHealthCore.dll
+14:05:33   FAIL SecurityHealthSsoUdk.dll
+14:05:33   FAIL SecurityHealthUdk.dll

@@ -1,0 +1,4 @@
+where pwsh
+dir C:\Windows\System32\WindowsPowerShell\v1.0\*.exe
+dir C:\Windows\WinSxS
+dir C:\Windows\System32\Recovery\WinRE

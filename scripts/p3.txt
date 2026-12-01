@@ -1,0 +1,4 @@
+dir "C:\Program Files\Windows Defender"
+dir "C:\Program Files (x86)\Microsoft\Edge\Application"
+dir C:\Windows\System32\Recovery
+where pwsh
