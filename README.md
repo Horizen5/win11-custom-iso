@@ -41,11 +41,18 @@
 │   ├── V10_设置清单_保留与恢复默认.md   # v10：Win10 风格版（13 保留 / 13 恢复默认）
 │   └── V11_设置清单_保留与恢复默认.md   # v11：Win11 原生风格版（11 保留 / 15 恢复默认）+ 成品校验数据
 ├── iso/
-│   └── autounattend.xml     # 无人值守应答文件：分区、账户、跳过 OOBE、DynamicUpdate 关闭
+│   ├── autounattend.xml     # 无人值守应答文件（最终版）：分区、账户、跳过 OOBE、DynamicUpdate 关闭
+│   └── variants/            # 分区方案变体：GPT 自动分区版 / MBR 原版（差异在磁盘布局段）
 ├── oem/                     # $OEM$\$$\Setup\Scripts\ 载荷，装机时由 setup.exe 拉起
 │   ├── SetupComplete.cmd    # 进桌面前的入口（SYSTEM 上下文）
 │   ├── SetupExtras.ps1      # 516 行主力脚本：删 appx、关服务、清素材、打策略
-│   └── UserTweaks.cmd       # Active Setup，每个新用户首次登录时执行一次
+│   ├── UserTweaks.cmd       # Active Setup，每个新用户首次登录时执行一次
+│   └── backup/              # v5 版 SetupExtras.ps1 备份（对照用）
+├── inventory/               # 精简前的基线快照（DISM 导出，映像版本 10.0.26300.9457）
+│   ├── a_pkg.txt / bw_pkg.txt         # 已安装 + 预置包清单
+│   ├── a_feat.txt / bw_feat.txt       # 可选功能清单
+│   └── a_sysapps.txt / bw_sysapps.txt # 系统应用清单
+│                                      # （a_ = 目标映像，bw_ = boot.wim）
 ├── tweaks/                  # 「顺手设置」通用包（可独立分发，已打包为 Win11_顺手设置_通用版.zip）
 │   ├── RUN.cmd              # 双击入口，负责提权
 │   ├── tweaks.ps1           # 873 行，真正写注册表的地方

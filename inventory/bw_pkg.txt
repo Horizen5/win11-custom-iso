@@ -1,0 +1,444 @@
+
+部署映像服务和管理工具
+版本: 10.0.26100.9549
+
+映像版本: 10.0.26100.2161
+
+程序包列表:
+
+程序包标识符 : Microsoft-OneCore-ApplicationModel-Sync-Desktop-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-OneCore-DirectX-Database-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Client-LanguagePack-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : Language Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Ethernet-Client-Intel-E1i68x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Ethernet-Client-Intel-E2f68-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Ethernet-Client-Realtek-Rtcx21x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Ethernet-Client-Vmware-Vmxnet3-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-FodMetadata-Package~31bf3856ad364e35~amd64~~10.0.26100.1
+状态 : 已安装
+发行类型 : Feature Pack
+安装时间 : 2024/4/1 16:35
+
+程序包标识符 : Microsoft-Windows-FodMetadataServicing-Desktop-CompDB-Package~31bf3856ad364e35~amd64~~10.0.26100.1
+状态 : 已安装
+发行类型 : Feature Pack
+安装时间 : 2024/4/1 16:35
+
+程序包标识符 : Microsoft-Windows-FodMetadataServicing-Desktop-Metadata-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : Feature Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Foundation-Package~31bf3856ad364e35~amd64~~10.0.26100.1
+状态 : 已安装
+发行类型 : Foundation
+安装时间 : 2024/4/1 7:29
+
+程序包标识符 : Microsoft-Windows-Hello-Face-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~zh-CN~11.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-InternetExplorer-Optional-Package~31bf3856ad364e35~amd64~~11.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Kernel-LA57-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-Basic-zh-cn-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-Fonts-Hans-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-Handwriting-zh-cn-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-OCR-zh-cn-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-Speech-zh-cn-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-LanguageFeatures-TextToSpeech-zh-cn-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Licenses-EnterpriseS-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : Language Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Licenses-EnterpriseS-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : Feature Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-MediaPlayer-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:38
+
+程序包标识符 : Microsoft-Windows-MSPaint-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 安装挂起
+发行类型 : Language Pack
+安装时间 : 2024/10/27 7:23
+
+程序包标识符 : Microsoft-Windows-NetFx3-OnDemand-Package~31bf3856ad364e35~amd64~~10.0.26100.1
+状态 : 安装挂起
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/27 7:23
+
+程序包标识符 : Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:38
+
+程序包标识符 : Microsoft-Windows-Notepad-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-PowerShell-ISE-FOD-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Printing-PMCPPC-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-SenseClient-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-SnippingTool-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-SnippingTool-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-StepsRecorder-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-TabletPCMath-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-VBSCRIPT-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wallpaper-Content-Extended-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Broadcom-Bcmpciedhd63-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63a-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Broadcom-Bcmwl63al-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwbw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwew00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwew01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwlv64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwns64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwsw00-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwtw02-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwtw04-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwtw06-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwtw08-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Intel-Netwtw10-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Marvel-Mrvlpcie8897-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Qualcomm-Athw8x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Qualcomm-Athwnx-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Qualcomm-Qcamain10x64-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Ralink-Netr28x-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Realtek-Rtl8192se-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Realtek-Rtwlane-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Realtek-Rtwlane01-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-Wifi-Client-Realtek-Rtwlane13-FOD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~zh-CN~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~amd64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~zh-CN~10.0.26100.1
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/4/1 16:37
+
+程序包标识符 : Microsoft-Windows-WMIC-FoD-Package~31bf3856ad364e35~wow64~~10.0.26100.2161
+状态 : 已安装
+发行类型 : OnDemand Pack
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Package_for_DotNetRollup_481~31bf3856ad364e35~amd64~~10.0.9277.2
+状态 : 已安装
+发行类型 : Update
+安装时间 : 2024/10/25 6:16
+
+程序包标识符 : Package_for_RollupFix~31bf3856ad364e35~amd64~~26100.2161.1.23
+状态 : 已安装
+发行类型 : Update
+安装时间 : 2024/10/25 6:19
+
+程序包标识符 : Package_for_ServicingStack_2160~31bf3856ad364e35~amd64~~26100.2160.1.2
+状态 : 已安装
+发行类型 : Update
+安装时间 : 2024/10/25 6:18
+
+操作成功完成。
